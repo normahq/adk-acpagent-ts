@@ -18,7 +18,12 @@ try {
     projectDirectory,
   );
   const packed = JSON.parse(pack);
-  const filename = packed[0]?.filename;
+  const entries = Array.isArray(packed)
+    ? packed
+    : packed !== null && typeof packed === 'object'
+      ? Object.values(packed)
+      : [];
+  const filename = entries[0]?.filename;
   if (typeof filename !== 'string') {
     throw new Error(`npm pack returned no filename: ${pack}`);
   }

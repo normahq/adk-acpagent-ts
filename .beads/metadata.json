@@ -1,0 +1,7 @@
+{
+  "database": "dolt",
+  "backend": "dolt",
+  "dolt_mode": "embedded",
+  "dolt_database": "ts_adk_acpagent",
+  "project_id": "27cc1dff-c174-42ad-ba98-ff8a9c44dcac"
+}

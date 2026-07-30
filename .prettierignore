@@ -1,0 +1,6 @@
+.beads/
+coverage/
+dist/
+docs/api/
+node_modules/
+package-lock.json

@@ -3,7 +3,7 @@
 ## Reporting a vulnerability
 
 Report security issues privately through a
-[GitHub security advisory](https://github.com/baldaworks/adk-acpagent-js/security/advisories/new).
+[GitHub security advisory](https://github.com/baldaworks/adk-acpagent-ts/security/advisories/new).
 Do not open a public issue.
 
 Include the affected package version, impact, reproduction steps, Node.js and

@@ -30,12 +30,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/baldaworks/adk-acpagent-js.git"
+    "url": "git+https://github.com/baldaworks/adk-acpagent-ts.git"
   },
   "bugs": {
-    "url": "https://github.com/baldaworks/adk-acpagent-js/issues"
+    "url": "https://github.com/baldaworks/adk-acpagent-ts/issues"
   },
-  "homepage": "https://github.com/baldaworks/adk-acpagent-js#readme",
+  "homepage": "https://github.com/baldaworks/adk-acpagent-ts#readme",
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",

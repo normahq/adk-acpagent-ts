@@ -1,5 +1,5 @@
 import {InMemoryRunner} from '@google/adk';
-import {createAcpAgent} from '@baldaworks/adk-acpagent';
+import {createAcpAgent} from '@normahq/adk-acpagent';
 
 export async function runProviderExample(
   command: readonly [string, ...string[]],

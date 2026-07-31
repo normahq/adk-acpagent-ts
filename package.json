@@ -1,5 +1,5 @@
 {
-  "name": "@baldaworks/adk-acpagent",
+  "name": "@normahq/adk-acpagent",
   "version": "0.1.0",
   "description": "ACP-backed Google ADK agent adapter for TypeScript",
   "license": "MIT",
@@ -30,12 +30,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/baldaworks/adk-acpagent-ts.git"
+    "url": "git+https://github.com/normahq/adk-acpagent-ts.git"
   },
   "bugs": {
-    "url": "https://github.com/baldaworks/adk-acpagent-ts/issues"
+    "url": "https://github.com/normahq/adk-acpagent-ts/issues"
   },
-  "homepage": "https://github.com/baldaworks/adk-acpagent-ts#readme",
+  "homepage": "https://github.com/normahq/adk-acpagent-ts#readme",
   "scripts": {
     "build": "tsc -p tsconfig.build.json",
     "typecheck": "tsc --noEmit",

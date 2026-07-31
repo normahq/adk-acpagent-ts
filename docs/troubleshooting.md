@@ -67,7 +67,7 @@ JSON-RPC failures with structured `provider_error` data are thrown as
 import {
   AcpProviderError,
   providerErrorFromAdkMetadata,
-} from '@baldaworks/adk-acpagent';
+} from '@normahq/adk-acpagent';
 
 const structured = providerErrorFromAdkMetadata(event.customMetadata);
 if (structured?.retryable) {

@@ -6,6 +6,11 @@ All notable changes to this project are documented here. The format follows
 
 ## [Unreleased]
 
+### Changed
+
+- Moved the canonical package to `@normahq/adk-acpagent` and repository to
+  `normahq/adk-acpagent-ts`.
+
 ## [0.1.0] - 2026-07-30
 
 ### Added
@@ -21,5 +26,5 @@ All notable changes to this project are documented here. The format follows
 - Deterministic subprocess tests, opt-in provider tests, generated TypeDoc, and
   packed-tarball consumer validation.
 
-[Unreleased]: https://github.com/baldaworks/adk-acpagent-ts/compare/v0.1.0...HEAD
-[0.1.0]: https://github.com/baldaworks/adk-acpagent-ts/releases/tag/v0.1.0
+[Unreleased]: https://github.com/normahq/adk-acpagent-ts/compare/v0.1.0...HEAD
+[0.1.0]: https://github.com/normahq/adk-acpagent-ts/releases/tag/v0.1.0

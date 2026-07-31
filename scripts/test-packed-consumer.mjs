@@ -67,7 +67,7 @@ try {
   await writeFile(
     join(consumerDirectory, 'consumer.ts'),
     `import {InMemoryRunner} from '@google/adk';
-import {createAcpAgent} from '@baldaworks/adk-acpagent';
+import {createAcpAgent} from '@normahq/adk-acpagent';
 
 const provider = process.env.FAKE_ACP_PROVIDER;
 if (!provider) throw new Error('FAKE_ACP_PROVIDER is required');

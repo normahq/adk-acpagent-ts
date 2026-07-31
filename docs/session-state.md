@@ -68,7 +68,7 @@ import {
   booleanSessionConfig,
   createAcpAgent,
   selectSessionConfig,
-} from '@baldaworks/adk-acpagent';
+} from '@normahq/adk-acpagent';
 
 const agent = await createAcpAgent({
   command: ['opencode', 'acp'],

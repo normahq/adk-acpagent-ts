@@ -1,6 +1,6 @@
 # Concepts
 
-`@baldaworks/adk-acpagent` connects two layers:
+`@normahq/adk-acpagent` connects two layers:
 
 - Google ADK owns runners, callbacks, invocation context, event persistence,
   session state, artifacts, and composition.

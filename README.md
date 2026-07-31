@@ -1,13 +1,13 @@
 # adk-acpagent-ts
 
-[![npm](https://img.shields.io/npm/v/@baldaworks/adk-acpagent)](https://www.npmjs.com/package/@baldaworks/adk-acpagent)
-[![CI](https://github.com/baldaworks/adk-acpagent-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/baldaworks/adk-acpagent-ts/actions/workflows/ci.yml)
-[![license](https://img.shields.io/github/license/baldaworks/adk-acpagent-ts)](LICENSE)
+[![npm](https://img.shields.io/npm/v/@normahq/adk-acpagent)](https://www.npmjs.com/package/@normahq/adk-acpagent)
+[![CI](https://github.com/normahq/adk-acpagent-ts/actions/workflows/ci.yml/badge.svg)](https://github.com/normahq/adk-acpagent-ts/actions/workflows/ci.yml)
+[![license](https://img.shields.io/github/license/normahq/adk-acpagent-ts)](LICENSE)
 
 Run Agent Client Protocol (ACP) coding agents as official Google ADK
 TypeScript `BaseAgent` implementations.
 
-`@baldaworks/adk-acpagent` starts an ACP subprocess, binds its sessions to ADK
+`@normahq/adk-acpagent` starts an ACP subprocess, binds its sessions to ADK
 session state, forwards structured prompts, and maps streamed messages,
 thoughts, tool activity, plans, usage, permissions, and provider errors into
 ADK events.
@@ -23,7 +23,7 @@ The adapter itself does not require Go, a Go toolchain, or Gemini credentials.
 ## Install
 
 ```sh
-npm install @baldaworks/adk-acpagent @google/adk
+npm install @normahq/adk-acpagent @google/adk
 ```
 
 The package is ESM-only.
@@ -32,7 +32,7 @@ The package is ESM-only.
 
 ```ts
 import {InMemoryRunner} from '@google/adk';
-import {createAcpAgent} from '@baldaworks/adk-acpagent';
+import {createAcpAgent} from '@normahq/adk-acpagent';
 
 const agent = await createAcpAgent({
   name: 'coding_agent',
@@ -103,7 +103,7 @@ import {
   booleanSessionConfig,
   createAcpAgent,
   selectSessionConfig,
-} from '@baldaworks/adk-acpagent';
+} from '@normahq/adk-acpagent';
 
 const agent = await createAcpAgent({
   command: ['npx', '-y', '@agentclientprotocol/codex-acp'],
@@ -143,7 +143,6 @@ The public permission types do not require importing the ACP SDK.
 - [Provider recipes](docs/provider-recipes.md)
 - [Troubleshooting](docs/troubleshooting.md)
 - [Go-to-TypeScript compatibility](docs/compatibility.md)
-- [Generated API reference](https://baldaworks.github.io/adk-acpagent-ts/)
 
 ## Development
 

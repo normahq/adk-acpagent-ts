@@ -67,7 +67,7 @@ it resolves. Always call `agent.close()` during application shutdown.
 | Provider         | Command                                                   |
 | ---------------- | --------------------------------------------------------- |
 | OpenCode         | `['opencode', 'acp']`                                     |
-| Codex            | `['npx', '-y', '@agentclientprotocol/codex-acp']`         |
+| Codex            | `['npx', '-y', '@normahq/codex-acp-bridge@latest']`       |
 | Claude Agent SDK | `['npx', '-y', '@agentclientprotocol/claude-agent-acp']`  |
 | Pi               | `['npx', '-y', 'pi-acp']`                                 |
 | Generic ACP      | Any executable that speaks ACP JSON-RPC over stdin/stdout |
@@ -106,7 +106,7 @@ import {
 } from '@normahq/adk-acpagent';
 
 const agent = await createAcpAgent({
-  command: ['npx', '-y', '@agentclientprotocol/codex-acp'],
+  command: ['npx', '-y', '@normahq/codex-acp-bridge@latest'],
   workingDirectory: process.cwd(),
   reasoningEffort: 'high',
   sessionConfig: [
@@ -155,7 +155,7 @@ Provider integration tests are opt-in:
 
 ```sh
 ACPAGENT_OPENCODE_COMMAND_JSON='["opencode","acp"]' npm test
-ACPAGENT_CODEX_COMMAND_JSON='["npx","-y","@agentclientprotocol/codex-acp"]' npm test
+ACPAGENT_CODEX_COMMAND_JSON='["npx","-y","@normahq/codex-acp-bridge@latest"]' npm test
 ```
 
 The default suite uses deterministic fake ACP subprocesses and does not require

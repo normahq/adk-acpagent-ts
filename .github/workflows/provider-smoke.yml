@@ -8,7 +8,6 @@ on:
         required: true
         type: choice
         options:
-          - codex
           - opencode
       prompt:
         description: Non-sensitive smoke prompt
@@ -35,9 +34,5 @@ jobs:
       - name: Run opt-in integration test
         run: npm test -- test/provider.integration.test.ts
         env:
-          ACPAGENT_CODEX_COMMAND_JSON: ${{ inputs.provider == 'codex' && '["npx","-y","@agentclientprotocol/codex-acp"]' || '' }}
           ACPAGENT_OPENCODE_COMMAND_JSON: ${{ inputs.provider == 'opencode' && '["npx","-y","opencode-ai","acp"]' || '' }}
           ACPAGENT_INTEGRATION_PROMPT: ${{ inputs.prompt }}
-          OPENAI_API_KEY: ${{ secrets.OPENAI_API_KEY }}
-          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
-          GOOGLE_GENERATIVE_AI_API_KEY: ${{ secrets.GOOGLE_GENERATIVE_AI_API_KEY }}

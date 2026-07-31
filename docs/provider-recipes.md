@@ -26,19 +26,17 @@ credentials and models through OpenCode.
 
 ```ts
 const agent = await createAcpAgent({
-  command: ['npx', '-y', '@agentclientprotocol/codex-acp'],
+  command: ['npx', '-y', '@normahq/codex-acp-bridge@latest'],
   workingDirectory: '/workspace',
   reasoningEffort: 'high',
   stderr: 'inherit',
 });
 ```
 
-Use the maintained
-[`agentclientprotocol/codex-acp`](https://github.com/agentclientprotocol/codex-acp)
-package. It supports ChatGPT login, `CODEX_API_KEY`, and `OPENAI_API_KEY`.
-The older `@zed-industries/codex-acp` repository is archived, and the
-`@normahq/codex-acp-bridge` command from the pinned Go baseline is retained
-only as migration history.
+Use [`@normahq/codex-acp-bridge`](https://github.com/normahq/codex-acp-bridge).
+It starts the local `codex app-server`, so the host must have the `codex` CLI
+on `PATH`, an authenticated Codex session, and an active Codex subscription.
+The bridge is not an OpenAI API proxy and does not require an OpenAI API key.
 
 ## Claude Agent SDK
 

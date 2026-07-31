@@ -17,7 +17,7 @@ Provider integration tests are intentionally opt-in:
 
 ```sh
 ACPAGENT_OPENCODE_COMMAND_JSON='["opencode","acp"]' npm test
-ACPAGENT_CODEX_COMMAND_JSON='["npx","-y","@agentclientprotocol/codex-acp"]' npm test
+ACPAGENT_CODEX_COMMAND_JSON='["npx","-y","@normahq/codex-acp-bridge@latest"]' npm test
 ```
 
 Use `ACPAGENT_INTEGRATION_CWD` to select the test workspace and

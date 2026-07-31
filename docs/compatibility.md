@@ -51,8 +51,8 @@ State keys keep the same wire values:
 ## Provider command changes
 
 The pinned Go baseline documented
-`@normahq/codex-acp-bridge@latest`. The maintained command is now
-`@agentclientprotocol/codex-acp`. Claude examples use the maintained
+`@normahq/codex-acp-bridge@latest`, which remains the Codex command in this
+TypeScript implementation. Claude examples use the maintained
 `@agentclientprotocol/claude-agent-acp` package rather than the older Zed
 package.
 

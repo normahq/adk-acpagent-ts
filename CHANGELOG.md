@@ -8,6 +8,8 @@ All notable changes to this project are documented here. The format follows
 
 ### Changed
 
+- Switched the documented and runnable Codex provider command to
+  `@normahq/codex-acp-bridge`.
 - Moved the canonical package to `@normahq/adk-acpagent` and repository to
   `normahq/adk-acpagent-ts`.
 
